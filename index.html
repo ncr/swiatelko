@@ -21,7 +21,7 @@ input:focus-visible{box-shadow:0 .14em 0 #dcb98a,0 0 0 .1em #ffcb4d}
 <main><h1>Światełko <b>na Wigilię</b></h1>
 <form autocomplete="off"><label for="h">Podaj hasło</label><input id="h" inputmode="numeric" maxlength="4" autocomplete="off" autofocus><div id="co" role="status"></div><div id="pas"><i></i></div></form></main>
 <script>if (!window.isSecureContext) location.replace(location.href.replace(/^http:/, "https:")); else (() => {
-const O = {"plik":"bajka-16bbd0eb22.bin","dl":13160867,"sol":"jUKVSU/elDHNZ1aG8FG2wg==","iv":"TYWtRCzLoX83IP5/","iv0":"BeGBXqZx1e2vCBp9","proba":"ahCLsnkR2Fhiz5KphEt28QluhkyUrPAvF0K1S6bRGcA=","obroty":2000000}, pole = document.getElementById('h'), co = document.getElementById('co'), form = document.forms[0], pas = document.querySelector('#pas i'), KL = 'swiatelko:klucz';
+const O = {"plik":"bajka-9d440f9f51.bin","dl":13479888,"sol":"nSTK7GHw1cXb5hcSUGf1Wg==","iv":"Q1pZ0tqNx1WLm92l","iv0":"P+9YPrigt3uYmWt/","proba":"a6OO3UlodXUJnIUUq/CMdX4YPqXMnJkrZU7dz+3Qp18=","obroty":2000000}, pole = document.getElementById('h'), co = document.getElementById('co'), form = document.forms[0], pas = document.querySelector('#pas i'), KL = 'swiatelko:klucz';
 const b = s => Uint8Array.from(atob(s), c => c.charCodeAt(0)), alg = iv => ({ name: 'AES-GCM', iv: b(iv) });
 let ile = 0, praca = false;
 const paczka = (async () => { const r = await fetch(O.plik); if (!r.ok) throw Error(r.status); const c = r.body.getReader(), u = new Uint8Array(O.dl); for (;;) { const { done, value } = await c.read(); if (done) break; u.set(value, ile); ile += value.length; if (praca) postep(); } if (ile !== O.dl) throw Error('urwane'); return u; })(); paczka.catch(() => {});
